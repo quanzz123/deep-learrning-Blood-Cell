@@ -1,0 +1,51 @@
+# =========================================================================
+# Git Ignore Configuration for Blood Cell Classification Project
+# =========================================================================
+
+# 1. Dataset (Yêu cầu chính của user: Không cho push thư mục dataset lên GitHub)
+dataset/
+
+# 2. Các file weights/models kích thước lớn (để tránh lỗi vượt quá giới hạn 100MB của GitHub)
+*.h5
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.pb
+
+# Loại trừ các file code Python trong thư mục models/
+# Nhưng vẫn giữ các file weights lớn bị ignore
+models/*.h5
+models/*.pth
+models/*.pt
+
+# 3. Python caching và thư viện môi trường ảo
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# 4. Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# 5. IDEs & Editors config
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# 6. OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store

@@ -41,10 +41,10 @@ Tập dữ liệu tế bào máu ngoại vi bao gồm tổng cộng **25,431 hì
 
 Dưới đây là biểu đồ phân phối dữ liệu và phân tích đặc trưng hình thái được tạo ra trong quá trình Phân tích Khám phá Dữ liệu (EDA):
 
-![Phân bố mẫu tế bào máu](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/dataset_distribution.png)
+![Phân bố mẫu tế bào máu](results/dataset_distribution.png)
 *Hình 1: Biểu đồ phân phối số lượng mẫu trên các tập dữ liệu Train, Validate và Test.*
 
-![Hình ảnh trung bình từng lớp](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/mean_class_images.png)
+![Hình ảnh trung bình từng lớp](results/mean_class_images.png)
 *Hình 2: Trực quan hình ảnh trung bình (Mean Image) của từng lớp thể hiện nét đặc trưng hình thái học.*
 
 ---
@@ -87,28 +87,28 @@ Dưới đây là chi tiết về đồ thị chuyển đổi Convergence (Loss 
 ### 💎 DenseNet121 (Mô hình Cân Bằng Tốt Nhất)
 | Đồ thị Hội tụ (Accuracy & Loss) | Ma Trận Nhầm Lẫn (Confusion Matrix) |
 | :---: | :---: |
-| ![DenseNet Accuracy & Loss](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/DenseNet/accurracy.png) <br> ![DenseNet Loss](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/DenseNet/loss.png) | ![DenseNet Confusion Matrix](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/DenseNet/confusion_matrix.png) |
+| ![DenseNet Accuracy & Loss](results/DenseNet/accurracy.png) <br> ![DenseNet Loss](results/DenseNet/loss.png) | ![DenseNet Confusion Matrix](results/DenseNet/confusion_matrix.png) |
 
 ---
 
 ### 🚀 ResNet50 (Mô hình Chính Xác Nhất)
 | Đồ thị Hội tụ (Accuracy & Loss) | Ma Trận Nhầm Lẫn (Confusion Matrix) |
 | :---: | :---: |
-| ![ResNet Accuracy](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/RESNET/accuracy.png) <br> ![ResNet Loss](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/RESNET/loss.png) | ![ResNet Confusion Matrix](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/RESNET/confusion_matrix.png) |
+| ![ResNet Accuracy](results/RESNET/accuracy.png) <br> ![ResNet Loss](results/RESNET/loss.png) | ![ResNet Confusion Matrix](results/RESNET/confusion_matrix.png) |
 
 ---
 
 ### 🎯 VGG16
 | Đồ thị Hội tụ (Accuracy & Loss) | Ma Trận Nhầm Lẫn (Confusion Matrix) |
 | :---: | :---: |
-| ![VGG16 Accuracy](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/VGG16/version1/accuracy.png) <br> ![VGG16 Loss](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/VGG16/version1/loss.png) | ![VGG16 Confusion Matrix](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/VGG16/version1/confusion_matrix.png) |
+| ![VGG16 Accuracy](results/VGG16/version1/accuracy.png) <br> ![VGG16 Loss](results/VGG16/version1/loss.png) | ![VGG16 Confusion Matrix](results/VGG16/version1/confusion_matrix.png) |
 
 ---
 
 ### ⚡ LeNet
 | Đồ thị Hội tụ (Accuracy & Loss) | Ma Trận Nhầm Lẫn (Confusion Matrix) |
 | :---: | :---: |
-| ![LeNet Accuracy](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/LENET/accuracy.png) <br> ![LeNet Loss](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/LENET/loss.png) | ![LeNet Confusion Matrix](file:///d:/WORKSPACE/MachineLearning/deep-learning-blood-cell/results/LENET/confusion_matrix.png) |
+| ![LeNet Accuracy](results/LENET/accuracy.png) <br> ![LeNet Loss](results/LENET/loss.png) | ![LeNet Confusion Matrix](results/LENET/confusion_matrix.png) |
 
 ---
 
